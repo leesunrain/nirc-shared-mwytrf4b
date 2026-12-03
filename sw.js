@@ -1,4 +1,4 @@
-// v2.1.6
+// v2.1.7
 // No member information, credentials, or API responses are cached.
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
